@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  background: #b11226;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  border-bottom: 2px solid #444;
+}
+
+.item {
+  background: #222;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background: #b11226;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
